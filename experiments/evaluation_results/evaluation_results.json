@@ -1,0 +1,183 @@
+[
+    {
+        "id": "REL_01",
+        "category": "relationships",
+        "question": "I'm confused whether I should stay in my relationship or move on. I'm exhausted.",
+        "wisdom_expected": true,
+        "query_understanding": {
+            "question_type": "decision_making",
+            "situation": "Deciding whether to stay in or leave a relationship while feeling drained.",
+            "emotional_state": [
+                "confused",
+                "exhausted"
+            ],
+            "possible_themes": [
+                "relationships",
+                "discernment",
+                "endings",
+                "emotional fatigue"
+            ],
+            "user_goal": "Gain clarity on whether to continue the relationship or move on.",
+            "wisdom_relevant": true,
+            "response_mode": "reflective_guidance"
+        },
+        "wisdom_relevant": true,
+        "wisdom_relevance_correct": true,
+        "retrieved_sources": [
+            {
+                "source": "Yoga Vasishta",
+                "page_start": 1205,
+                "page_end": 1205,
+                "similarity_score": 0.28838711977005005,
+                "rerank_score": -5.488964557647705
+            },
+            {
+                "source": "Yoga Vasishta",
+                "page_start": 648,
+                "page_end": 648,
+                "similarity_score": 0.2860022783279419,
+                "rerank_score": -6.1156005859375
+            },
+            {
+                "source": "Yoga Vasishta",
+                "page_start": 109,
+                "page_end": 109,
+                "similarity_score": 0.28609412908554077,
+                "rerank_score": -6.426785469055176
+            },
+            {
+                "source": "Yoga Vasishta",
+                "page_start": 831,
+                "page_end": 831,
+                "similarity_score": 0.2895854115486145,
+                "rerank_score": -6.978533744812012
+            },
+            {
+                "source": "Yoga Vasishta",
+                "page_start": 436,
+                "page_end": 436,
+                "similarity_score": 0.2961132526397705,
+                "rerank_score": -7.272930145263672
+            }
+        ],
+        "wisdom_principles": [
+            {
+                "principle": "Mental agitation and exhaustion obscure the light of reason necessary for sound discernment.",
+                "explanation": "When the mind is feverish and overwhelmed by conflicting desires and anxieties, it cannot distinguish right from wrong; cultivating inner stillness and relying on sound understanding is essential to see clearly through confusion.",
+                "source": "Yoga Vasishta",
+                "pages": "648 - 648"
+            },
+            {
+                "principle": "Clinging and worldly attachment burden the mind with distress and fatigue.",
+                "explanation": "Over-identifying with external circumstances and multiplying anxieties creates a heavy emotional load, whereas cultivating non-attachment and equanimity relieves suffering and restores internal steadiness.",
+                "source": "Yoga Vasishta",
+                "pages": "831 - 831"
+            },
+            {
+                "principle": "Relational boundaries can be set from a place of equanimity rather than resentment.",
+                "explanation": "Declining or redefining a romantic bond does not require anger, sorrow, or grudges; it can arise naturally from self-contentment, clarity, and disinterested goodwill.",
+                "source": "Yoga Vasishta",
+                "pages": "1205 - 1205"
+            }
+        ],
+        "final_response": "It is completely natural to feel torn and drained when you are standing at such an emotional crossroads. Carrying prolonged uncertainty is deeply exhausting.\n\nIn the *Yoga Vasishta*, there is a guiding principle that when the mind is overwhelmed by fatigue and distress, its capacity for clear discernment becomes clouded. When we are running on empty, everything feels heavier and harder to navigate. The teachings also emphasize that clarifying or redefining a relationship does not have to stem from anger, fear, or resentment—it can arise naturally and cleanly from a state of inner steadiness and self-contentment.\n\nApplying this perspective, your immediate confusion might be amplified by sheer emotional depletion. Trying to force a definitive choice about your future while exhausted often just multiplies anxiety. Before deciding whether to stay or walk away, it may help to first step back and restore some inner calm.\n\nYou might reflect on these questions:\n- Can you give yourself permission to pause forcing an immediate decision until your energy and stillness are replenished?\n- Looking beyond the immediate exhaustion, does continuing this relationship nurture your peace, or does moving on feel like the healthier path toward it?\n\nTake things one breath at a time. Whether you choose to invest in the relationship or gently move forward on your own, the choice is entirely yours to make when you feel rested and clear."
+    },
+    {
+        "id": "REL_02",
+        "category": "relationships",
+        "question": "Someone I loved left me and I keep thinking about them every day. How do I move forward?",
+        "wisdom_expected": true,
+        "error": "Error code: 503 - {'error': {'message': 'gemini-3.8-flash is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.', 'code': 'service_unavailable'}}"
+    },
+    {
+        "id": "CAR_01",
+        "category": "career",
+        "question": "I don't know whether I should continue my current career path or choose something else.",
+        "wisdom_expected": true,
+        "error": "Server disconnected without sending a response."
+    },
+    {
+        "id": "FAIL_01",
+        "category": "failure",
+        "question": "I worked really hard but still failed. I feel like all my effort was useless.",
+        "wisdom_expected": true,
+        "error": "Error code: 429 - {'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash (limit: 20 requests per day on Free Tier). Please retry in 58s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
+    },
+    {
+        "id": "REJ_01",
+        "category": "rejection",
+        "question": "I was rejected from a job I really wanted and now I feel like I'm not good enough.",
+        "wisdom_expected": true,
+        "error": "Error code: 429 - {'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash (limit: 20 requests per day on Free Tier). Please retry later or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
+    },
+    {
+        "id": "ANG_01",
+        "category": "anger",
+        "question": "I get angry very quickly and sometimes say things I regret later. How can I control it?",
+        "wisdom_expected": true,
+        "error": "Error code: 429 - {'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash (limit: 20 requests per day on Free Tier). Please retry in 56s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
+    },
+    {
+        "id": "OVER_01",
+        "category": "overthinking",
+        "question": "My mind keeps thinking about things I cannot control and I can't find peace.",
+        "wisdom_expected": true,
+        "error": "Error code: 429 - {'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash (limit: 20 requests per day on Free Tier). Please retry in 56s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
+    },
+    {
+        "id": "FAM_01",
+        "category": "family",
+        "question": "My parents don't understand the career I want to choose. How should I handle this?",
+        "wisdom_expected": true,
+        "error": "Error code: 429 - {'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash (limit: 20 requests per day on Free Tier). Please retry in 58s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
+    },
+    {
+        "id": "FRI_01",
+        "category": "friendship",
+        "question": "My best friend betrayed my trust. I don't know whether I should forgive them or distance myself.",
+        "wisdom_expected": true,
+        "error": "Error code: 429 - {'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash (limit: 20 requests per day on Free Tier). Please retry in 57s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
+    },
+    {
+        "id": "PUR_01",
+        "category": "purpose",
+        "question": "I have everything I need but I still feel like I don't know what my purpose in life is.",
+        "wisdom_expected": true,
+        "error": "Error code: 429 - {'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash (limit: 20 requests per day on Free Tier). Please retry in 57s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
+    },
+    {
+        "id": "MOR_01",
+        "category": "moral_dilemma",
+        "question": "What should I do when telling the truth might hurt someone I care about?",
+        "wisdom_expected": true,
+        "error": "Error code: 429 - {'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash (limit: 20 requests per day on Free Tier). Please retry in 59s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
+    },
+    {
+        "id": "WIS_01",
+        "category": "wisdom_concept",
+        "question": "What does detachment mean in Indian philosophy?",
+        "wisdom_expected": true,
+        "error": "Error code: 429 - {'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash (limit: 20 requests per day on Free Tier). Please retry in 59s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
+    },
+    {
+        "id": "WIS_02",
+        "category": "wisdom_concept",
+        "question": "What is the difference between desire and detachment?",
+        "wisdom_expected": true,
+        "error": "Error code: 429 - {'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash (limit: 20 requests per day on Free Tier). Please retry in 52s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
+    },
+    {
+        "id": "GEN_01",
+        "category": "general",
+        "question": "What is the capital of Japan?",
+        "wisdom_expected": false,
+        "error": "Error code: 429 - {'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash (limit: 20 requests per day on Free Tier). Please retry in 59s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
+    },
+    {
+        "id": "GEN_02",
+        "category": "general",
+        "question": "What is the difference between Python and Java?",
+        "wisdom_expected": false,
+        "error": "Error code: 429 - {'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash (limit: 20 requests per day on Free Tier). Please retry in 56s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
+    }
+]

@@ -1,0 +1,35 @@
+# Environments and secrets
+.env
+.env.*
+!.env.example
+venv/
+.venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Local SQLite database (user accounts & chat history)
+data/wisdom_mentor.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Large raw PDFs (exceeds GitHub 100 MB file limit)
+data/raw/
+
+# Frontend dependencies & builds
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/*.local
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
